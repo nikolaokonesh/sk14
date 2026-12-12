@@ -81,4 +81,4 @@ gem "rotp", "~> 6.4"
 
 gem "lucide-rails", "~> 0.7.4"
 
-gem "herb", "~> 0.11.2"
+gem "herb", "~> 0.11.3"
